@@ -185,3 +185,53 @@ p {
   background-color: rgba(255, 240, 240, 0.5);
   border-radius: 12px;
 }
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+  .letter-window {
+    width: 95vw;
+    padding-top: 140px; /* Reduced top padding */
+    gap: 10px;
+  }
+
+  h1 {
+    font-size: 24px; /* Smaller title */
+  }
+
+  p {
+    font-size: 28px; /* Smaller text */
+  }
+
+  .cat {
+    width: 180px; /* Smaller cat */
+  }
+  
+  .letter-window.final .cat {
+      width: 140px;
+  }
+
+  .buttons {
+    gap: 15px; /* Smaller gap between buttons */
+  }
+
+  .btn, .yes-btn, .no-btn {
+    width: 100px; /* Smaller buttons */
+  }
+  
+  .final-text {
+      font-size: 18px;
+  }
+  
+  #spotify-player {
+    width: 80%; /* Takes up more relative width but centered */
+    left: 50%;
+    transform: translateX(-50%); /* Centered */
+    right: auto;
+    bottom: 10px;
+    opacity: 0.8; /* Slightly more transparent */
+  }
+  
+  #spotify-player:hover {
+      opacity: 1;
+  }
+}
